@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>计算器工具</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>计算器工具</h1>
+    <div class="calculator-container">
+        <div class="calculator" id="jianhui">
+            <h2>建辉计算器</h2>
+            <div class="switch-buttons">
+                <button onclick="switchCalculator('jianhui')">建辉</button>
+                <button onclick="switchCalculator('jinzhou')">金州</button>
+                <button onclick="switchCalculator('jiulong')">玖龙</button>
+            </div>
+            <form>
+                <label for="fee-jianhui">手续费:</label>
+                <input type="number" id="fee-jianhui" required>
+                <label for="weight-jianhui">司磅重量:</label>
+                <input type="number" id="weight-jianhui" required>
+                <label for="price-jianhui">单价:</label>
+                <input type="number" id="price-jianhui" required>
+                <label for="settle-weight-jianhui">结算重量:</label>
+                <input type="number" id="settle-weight-jianhui" required>
+                <label for="tax-jianhui">税费:</label>
+                <input type="number" id="tax-jianhui" required>
+                <label for="agency-fee-jianhui">中介费:</label>
+                <input type="number" id="agency-fee-jianhui" required>
+                <button type="button" onclick="calculateJianhui()">计算</button>
+            </form>
+            <div id="result-jianhui"></div>
+        </div>
+
+        <div class="calculator" id="jinzhou" style="display: none;">
+            <h2>金州计算器</h2>
+            <div class="switch-buttons">
+                <button onclick="switchCalculator('jianhui')">建辉</button>
+                <button onclick="switchCalculator('jinzhou')">金州</button>
+                <button onclick="switchCalculator('jiulong')">玖龙</button>
+            </div>
+            <form>
+                <label for="fee-jinzhou">手续费:</label>
+                <input type="number" id="fee-jinzhou" required>
+                <label for="gross-weight-jinzhou">毛重:</label>
+                <input type="number" id="gross-weight-jinzhou" required>
+                <label for="tare-weight-jinzhou">皮重:</label>
+                <input type="number" id="tare-weight-jinzhou" required>
+                <label for="price-jinzhou">单价:</label>
+                <input type="number" id="price-jinzhou" required>
+                <label for="settle-weight-jinzhou">结算重量:</label>
+                <input type="number" id="settle-weight-jinzhou" required>
+                <label for="tax-jinzhou">税费:</label>
+                <input type="number" id="tax-jinzhou" required>
+                <label for="agency-fee-jinzhou">中介费:</label>
+                <input type="number" id="agency-fee-jinzhou" required>
+                <button type="button" onclick="calculateJinzhou()">计算</button>
+            </form>
+            <div id="result-jinzhou"></div>
+        </div>
+
+        <div class="calculator" id="jiulong" style="display: none;">
+            <h2>玖龙计算器</h2>
+            <div class="switch-buttons">
+                <button onclick="switchCalculator('jianhui')">建辉</button>
+                <button onclick="switchCalculator('jinzhou')">金州</button>
+                <button onclick="switchCalculator('jiulong')">玖龙</button>
+            </div>
+            <form>
+                <label for="fee-jiulong">手续费:</label>
+                <input type="number" id="fee-jiulong" required>
+                <label for="weight-jiulong">司磅重量:</label>
+                <input type="number" id="weight-jiulong" required>
+                <label for="price-jiulong">单价:</label>
+                <input type="number" id="price-jiulong" required>
+                <label for="settle-weight-jiulong">结算重量:</label>
+                <input type="number" id="settle-weight-jiulong" required>
+                <label for="tax-jiulong">税费:</label>
+                <input type="number" id="tax-jiulong" required>
+                <label for="freight-subsidy-jiulong">运费补贴:</label>
+                <input type="number" id="freight-subsidy-jiulong" required>
+                <label for="arrival-subsidy-jiulong">到货补贴:</label>
+                <input type="number" id="arrival-subsidy-jiulong" required>
+                <label for="agency-fee-jiulong">中介费:</label>
+                <input type="number" id="agency-fee-jiulong" required>
+                <button type="button" onclick="calculateJiulong()">计算</button>
+            </form>
+            <div id="result-jiulong"></div>
+        </div>
+    </div>
+    <script src="calculator.js"></script>
+</body>
+</html>

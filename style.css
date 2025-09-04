@@ -1,0 +1,114 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.calculator-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.calculator {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 300px;
+    position: relative;
+}
+
+.calculator h2 {
+    margin-top: 0;
+    color: #444;
+}
+
+.calculator form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.calculator label {
+    font-weight: bold;
+}
+
+.calculator input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.calculator button {
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.calculator button:hover {
+    background-color: #0056b3;
+}
+
+#result-jianhui,
+#result-jinzhou,
+#result-jiulong {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+#result-jianhui span.client-money,
+#result-jinzhou span.client-money,
+#result-jiulong span.client-money {
+    color: red;
+    background-color: yellow;
+    padding: 2px 5px;
+    border-radius: 3px;
+}
+
+.switch-buttons button {
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    margin: 0 5px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.switch-buttons button:hover {
+    background-color: #5a6268;
+}
+
+.switch-buttons button.active {
+    background-color: #007bff;
+    color: white;
+}
+
+.switch-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.switch-buttons button {
+    padding: 8px;
+    background-color: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.switch-buttons button:hover {
+    background-color: #5a6268;
+}
